@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#6c4ee3">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body data-page="signup">
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Skill<span>Swap</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li class="user-only"><a href="find.html" data-page="find">Find a Skill</a></li>
+          <li class="user-only"><a href="requests.html" data-page="requests">Swap Requests</a></li>
+          <li class="user-only"><a href="groups.html" data-page="groups">Study Groups</a></li>
+          <li class="user-only"><a href="profile.html" data-page="profile">My Profile</a></li>
+          <li><a href="about.html" data-page="about">About</a></li>
+          <li class="guest-only"><a href="login.html" data-page="login">Log In</a></li>
+          <li class="guest-only"><a href="signup.html" data-page="signup">Sign Up</a></li>
+          <li class="user-only"><span id="navUser"></span></li>
+          <li class="user-only"><a href="#" id="logoutBtn">Log Out</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="form-box">
+      <h1>Create your account</h1>
+      <form id="signupForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Uswa Tabassum">
+          <span class="error"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@uni.edu">
+          <span class="error"></span>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="At least 6 characters">
+          <span class="error"></span>
+        </div>
+        <div class="field">
+          <label for="semester">Semester</label>
+          <select id="semester" name="semester">
+            <option value="">Choose...</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+          </select>
+          <span class="error"></span>
+        </div>
+        <button type="submit" class="btn">Sign Up</button>
+        <p class="hint" style="margin-top:12px">Already have an account? <a href="login.html">Log in</a></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p id="modeNote" class="mode-note"></p>
+    <p>&copy; 2026 SkillSwap &middot; ICT Project &middot; BSBI-FALL-26-A, Air University</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

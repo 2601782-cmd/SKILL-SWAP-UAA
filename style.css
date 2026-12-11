@@ -1,0 +1,244 @@
+/* ===== SkillSwap - one CSS file for every page ===== */
+
+/* 1. Colours and fonts in one place (CSS variables) */
+:root {
+  --primary: #6c4ee3;      /* purple */
+  --primary-dark: #5136c2;
+  --accent: #ffb547;       /* orange */
+  --bg: #f6f5fc;
+  --card: #ffffff;
+  --text: #2b2b3c;
+  --muted: #6e6e85;
+  --error: #d93838;
+  --success: #1f9d61;
+  --radius: 14px;
+  --font: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { flex: 1; width: 100%; max-width: 1100px; margin: 0 auto; padding: 32px 20px; }
+a { color: var(--primary); }
+h1, h2, h3 { line-height: 1.25; margin-bottom: 12px; }
+
+/* 2. Header and menu (same on every page) */
+header {
+  background: var(--card);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+.logo span { color: var(--accent); }
+
+nav ul { list-style: none; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+nav a:hover, nav a.active { background: var(--bg); color: var(--primary); }
+#navUser { font-size: 0.9rem; color: var(--muted); }
+
+/* 3. Footer */
+footer {
+  background: var(--text);
+  color: #ddd;
+  text-align: center;
+  padding: 18px;
+  font-size: 0.9rem;
+}
+
+/* 4. Buttons */
+.btn {
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font);
+  font-size: 0.95rem;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  background: var(--primary);
+  color: #fff;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
+.btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+.btn-outline:hover { background: var(--primary); color: #fff; }
+.btn-small { padding: 6px 14px; font-size: 0.85rem; }
+.btn-green { background: var(--success); }
+.btn-red { background: var(--error); }
+.btn:disabled { background: #b9b9c9; cursor: default; transform: none; }
+
+/* 5. Home page hero */
+.hero {
+  background: linear-gradient(135deg, var(--primary), #9b6cf0);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 56px 32px;
+  text-align: center;
+  margin-bottom: 36px;
+}
+.hero h1 { font-size: 2.4rem; }
+.hero p { font-size: 1.1rem; max-width: 600px; margin: 0 auto 24px; }
+.hero .btn { background: var(--accent); color: var(--text); margin: 4px; }
+.hero .btn-outline { background: transparent; color: #fff; border-color: #fff; }
+
+/* 6. Cards and grids (Grid layout) */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1); }
+.card .icon { font-size: 2rem; }
+.card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 10px; }
+.avatar {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--text);
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 10px;
+}
+
+/* Skill tags */
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }
+.tag { background: #ece8fd; color: var(--primary); padding: 2px 10px; border-radius: 20px; font-size: 0.8rem; }
+.tag.learn { background: #fff1dc; color: #a86400; }
+
+/* Status badges */
+.badge { padding: 2px 10px; border-radius: 20px; font-size: 0.8rem; color: #fff; }
+.badge.pending { background: var(--accent); color: var(--text); }
+.badge.accepted { background: var(--success); }
+.badge.declined { background: var(--error); }
+
+/* 7. Forms */
+.form-box {
+  background: var(--card);
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+.form-box.wide { max-width: 620px; }
+.field { margin-bottom: 16px; }
+label { display: block; font-weight: 600; margin-bottom: 4px; font-size: 0.9rem; }
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #e0dfeb;
+  border-radius: 10px;
+  font-family: var(--font);
+  font-size: 0.95rem;
+}
+input:focus, select:focus { outline: none; border-color: var(--primary); }
+input.invalid { border-color: var(--error); }
+.error { color: var(--error); font-size: 0.82rem; min-height: 1em; display: block; }
+.hint { color: var(--muted); font-size: 0.8rem; }
+.message { padding: 10px 14px; border-radius: 10px; margin-bottom: 16px; display: none; }
+.message.show { display: block; }
+.message.ok { background: #dff5ea; color: var(--success); }
+
+.search-box { max-width: 520px; margin: 0 auto 28px; }
+.search-box input { padding: 14px 18px; font-size: 1rem; }
+.empty { text-align: center; color: var(--muted); padding: 30px; }
+
+/* Request list rows (Flexbox) */
+.row {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.row .actions { display: flex; gap: 8px; }
+.section-title { margin: 28px 0 14px; }
+
+/* 8. Media queries - phone and tablet */
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  nav ul { flex-direction: column; align-items: flex-start; width: 100%; }
+  nav a { display: block; }
+  .grid { grid-template-columns: 1fr; }
+  .hero { padding: 36px 18px; }
+  .hero h1 { font-size: 1.8rem; }
+  .form-box { padding: 22px; }
+}
+
+/* Profile page: form + preview side by side, one column on phones */
+.profile-layout { grid-template-columns: 2fr 1fr; align-items: start; }
+@media (max-width: 640px) {
+  .profile-layout { grid-template-columns: 1fr; }
+}
+
+/* ===== App additions ===== */
+[hidden] { display: none !important; }
+.message.bad { background: #fde3e3; color: var(--error); }
+.mode-note { font-size: 0.8rem; opacity: 0.75; margin-bottom: 4px; }
+.install-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 36px;
+  border-left: 5px solid var(--accent);
+}
+.install-box p { margin-bottom: 4px; }
+@media (max-width: 640px) {
+  .install-box { flex-direction: column; align-items: flex-start; }
+}
+/* When opened as an installed app, leave room for the phone's notch */
+@media (display-mode: standalone) {
+  header { padding-top: env(safe-area-inset-top); }
+}
+
+/* Phone menu: one swipeable row instead of a long list (app feel) */
+@media (max-width: 640px) {
+  .header-inner { flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 14px; }
+  nav ul { flex-direction: row; flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: none; }
+  nav ul::-webkit-scrollbar { display: none; }
+  nav li { flex: none; }
+  nav a { white-space: nowrap; background: var(--bg); }
+  #navUser { white-space: nowrap; padding: 6px 4px; }
+}

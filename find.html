@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find a Skill | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#6c4ee3">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body data-page="find">
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Skill<span>Swap</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li class="user-only"><a href="find.html" data-page="find">Find a Skill</a></li>
+          <li class="user-only"><a href="requests.html" data-page="requests">Swap Requests</a></li>
+          <li class="user-only"><a href="groups.html" data-page="groups">Study Groups</a></li>
+          <li class="user-only"><a href="profile.html" data-page="profile">My Profile</a></li>
+          <li><a href="about.html" data-page="about">About</a></li>
+          <li class="guest-only"><a href="login.html" data-page="login">Log In</a></li>
+          <li class="guest-only"><a href="signup.html" data-page="signup">Sign Up</a></li>
+          <li class="user-only"><span id="navUser"></span></li>
+          <li class="user-only"><a href="#" id="logoutBtn">Log Out</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 style="text-align:center">Find a Skill</h1>
+    <p class="hint" style="text-align:center; margin-bottom:16px">Type a skill to see who can teach it.</p>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="Search a skill, e.g. C++, Canva, Maths">
+    </div>
+    <section class="grid" id="studentList"></section>
+  </main>
+
+  <footer>
+    <p id="modeNote" class="mode-note"></p>
+    <p>&copy; 2026 SkillSwap &middot; ICT Project &middot; BSBI-FALL-26-A, Air University</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

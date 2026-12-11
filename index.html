@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | SkillSwap</title>
+  <meta name="claude:search" content="A working student skill exchange website where students sign up, list skills they can teach and want to learn, search classmates by skill, send swap requests and join study groups. Purple and orange cards with a sticky menu. Also called a skill swap or peer tutoring platform.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#6c4ee3">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body data-page="home">
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Skill<span>Swap</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li class="user-only"><a href="find.html" data-page="find">Find a Skill</a></li>
+          <li class="user-only"><a href="requests.html" data-page="requests">Swap Requests</a></li>
+          <li class="user-only"><a href="groups.html" data-page="groups">Study Groups</a></li>
+          <li class="user-only"><a href="profile.html" data-page="profile">My Profile</a></li>
+          <li><a href="about.html" data-page="about">About</a></li>
+          <li class="guest-only"><a href="login.html" data-page="login">Log In</a></li>
+          <li class="guest-only"><a href="signup.html" data-page="signup">Sign Up</a></li>
+          <li class="user-only"><span id="navUser"></span></li>
+          <li class="user-only"><a href="#" id="logoutBtn">Log Out</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Teach what you know. Learn what you love.</h1>
+      <p>SkillSwap is a free platform where students exchange skills with each other. No money, just learning together.</p>
+      <div id="heroButtons">
+        <a href="signup.html" class="btn">Sign Up Free</a>
+        <a href="login.html" class="btn btn-outline">Log In</a>
+      </div>
+    </section>
+
+    <section id="installBox" class="card install-box">
+      <div>
+        <h3>📱 Get the SkillSwap app</h3>
+        <p>Install SkillSwap on your phone. It opens like a normal app, with its own icon.</p>
+        <p id="iosHelp" class="hint" hidden>On iPhone: tap the Share button in Safari, then <strong>Add to Home Screen</strong>.</p>
+        <p class="hint">On Android: tap the button, or open the Chrome menu (⋮) and choose <strong>Install app</strong>.</p>
+      </div>
+      <button id="installBtn" class="btn" hidden>Install App</button>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">📝</div>
+          <h3>1. Make your profile</h3>
+          <p>Add the skills you can teach and the skills you want to learn.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔍</div>
+          <h3>2. Find a partner</h3>
+          <p>Search a skill and see students who can teach it.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🤝</div>
+          <h3>3. Swap skills</h3>
+          <p>Send a swap request, or join a study group, and start learning.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Why SkillSwap?</h2>
+      <div class="grid">
+        <article class="card"><h3>💸 Free</h3><p>No tutor fees. You pay with your own skills.</p></article>
+        <article class="card"><h3>🎓 Students only</h3><p>Learn from classmates who understand your courses.</p></article>
+        <article class="card"><h3>👥 <span id="studentCount">12</span> students</h3><p>Already sharing skills like C++, Canva, Maths and English.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p id="modeNote" class="mode-note"></p>
+    <p>&copy; 2026 SkillSwap &middot; ICT Project &middot; BSBI-FALL-26-A, Air University</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

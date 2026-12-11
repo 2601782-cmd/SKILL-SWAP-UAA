@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | SkillSwap</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#6c4ee3">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body data-page="about">
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Skill<span>Swap</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-page="home">Home</a></li>
+          <li class="user-only"><a href="find.html" data-page="find">Find a Skill</a></li>
+          <li class="user-only"><a href="requests.html" data-page="requests">Swap Requests</a></li>
+          <li class="user-only"><a href="groups.html" data-page="groups">Study Groups</a></li>
+          <li class="user-only"><a href="profile.html" data-page="profile">My Profile</a></li>
+          <li><a href="about.html" data-page="about">About</a></li>
+          <li class="guest-only"><a href="login.html" data-page="login">Log In</a></li>
+          <li class="guest-only"><a href="signup.html" data-page="signup">Sign Up</a></li>
+          <li class="user-only"><span id="navUser"></span></li>
+          <li class="user-only"><a href="#" id="logoutBtn">Log Out</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>About SkillSwap</h1>
+    <p style="max-width:720px; margin-bottom:24px">SkillSwap is our ICT semester project. Many students are good at one thing and weak at another. SkillSwap connects them so they can teach each other for free.</p>
+
+    <h2 class="section-title">Our team</h2>
+    <div class="grid">
+      <article class="card"><div class="avatar">UT</div><h3>Uswa Tabassum</h3><p>Team member</p></article>
+      <article class="card"><div class="avatar">AY</div><h3>Arham Yasir</h3><p>Team member</p></article>
+      <article class="card"><div class="avatar">AM</div><h3>Aima Mateen</h3><p>Team member</p></article>
+    </div>
+
+    <h2 class="section-title">Class details</h2>
+    <div class="card">
+      <p><strong>Course:</strong> Information and Communication Technology (ICT)</p>
+      <p><strong>Class:</strong> BSBI-FALL-26-A, 1st Semester</p>
+      <p><strong>University:</strong> Air University</p>
+      <p><strong>Teacher:</strong> [Teacher's name]</p>
+    </div>
+  </main>
+
+  <footer>
+    <p id="modeNote" class="mode-note"></p>
+    <p>&copy; 2026 SkillSwap &middot; ICT Project &middot; BSBI-FALL-26-A, Air University</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
